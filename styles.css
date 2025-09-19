@@ -1,0 +1,91 @@
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Hintergrund */
+body {
+  background-color: #00dbd0; /* Türkis */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Rechnercontainer */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Taschenrechner-Box */
+.calculator {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  width: 250px;
+}
+
+/* Display */
+.display {
+  width: 100%;
+  height: 50px;
+  text-align: right;
+  font-size: 24px;
+  margin-bottom: 10px;
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Buttons */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+}
+
+.btn {
+  height: 50px;
+  font-size: 18px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background: #f2f2f2;
+  transition: background 0.2s;
+}
+
+.btn:hover {
+  background: #ddd;
+}
+
+.operator {
+  background: #ffb74d;
+}
+
+.operator:hover {
+  background: #ffa726;
+}
+
+.equals {
+  background: #66bb6a;
+  color: white;
+}
+
+.equals:hover {
+  background: #57a05a;
+}
+
+.clear {
+  background: #ef5350;
+  color: white;
+}
+
+.clear:hover {
+  background: #d32f2f;
+}
